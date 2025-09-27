@@ -1,7 +1,7 @@
-import MemeGenerator from "@/components/MemeGenerator";
+import EnhancedMemeGenerator from "@/components/EnhancedMemeGenerator";
 
 const Index = () => {
-  return <MemeGenerator />;
+  return <EnhancedMemeGenerator />;
 };
 
 export default Index;
