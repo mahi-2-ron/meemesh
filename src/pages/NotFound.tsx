@@ -1,5 +1,7 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Home } from "lucide-react";
 
 const NotFound = () => {
   const location = useLocation();
@@ -9,13 +11,21 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-gray-600">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 underline hover:text-blue-700">
-          Return to Home
-        </a>
+    <div className="min-h-screen bg-gradient-background flex items-center justify-center px-4">
+      <div className="text-center space-y-6 max-w-md">
+        <div className="text-8xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+          404
+        </div>
+        <h1 className="text-2xl font-bold text-foreground">Page Not Found</h1>
+        <p className="text-muted-foreground">
+          Looks like this page went viral and disappeared! Let's get you back to creating memes.
+        </p>
+        <Button asChild variant="secondary" size="lg" className="transition-bounce">
+          <a href="/">
+            <Home className="w-4 h-4 mr-2" />
+            Back to Meme Generator
+          </a>
+        </Button>
       </div>
     </div>
   );
